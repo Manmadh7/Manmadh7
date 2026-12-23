@@ -14,9 +14,8 @@ I’m **Gade Manmada Reddy**, a computer science student at **Vel Tech Universit
 
 ~~~yaml
 degree: B.Tech in CSE (Data Science)
-class: 2027
-cgpa: 8.7
-focus: Computer vision, IoT, automation
+Year of Pass: 2027
+focus:Software-Engineering
 seeking: Entry-level software roles
 ~~~
 
