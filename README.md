@@ -1,4 +1,5 @@
 <a id="top"></a>
+
 <img src="./vision.svg" width="100%" alt="Gade Manmada Reddy • Software engineering, computer vision and automation" />
 
 <p align="center">
@@ -14,8 +15,9 @@ I’m **Gade Manmada Reddy**, a computer science student at **Vel Tech Universit
 
 ~~~yaml
 degree: B.Tech in CSE (Data Science)
-Year of Pass: 2027
-focus:Software-Engineering
+class: 2027
+cgpa: 8.7
+focus: Computer vision, IoT, automation
 seeking: Entry-level software roles
 ~~~
 
